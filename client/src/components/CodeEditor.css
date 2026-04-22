@@ -1,0 +1,14 @@
+.code-editor-wrapper {
+  flex: 1;
+  overflow: hidden;
+  height: 100%;
+}
+
+.code-editor-wrapper .cm-editor {
+  height: 100%;
+}
+
+.code-editor-wrapper .cm-scroller {
+  font-family: "Fira Code", monospace !important;
+  line-height: 1.6;
+}
